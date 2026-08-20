@@ -1,4 +1,4 @@
-const  = () => {
+const Subscription = () => {
     
     
     return (
@@ -6,4 +6,4 @@ const  = () => {
     )
 }
 
-export default 
+export default Subscription
