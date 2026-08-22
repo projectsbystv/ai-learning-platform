@@ -1,8 +1,13 @@
+import { PricingTable } from "@clerk/nextjs"
+
 const Subscription = () => {
     
     
     return (
-        <div>d</div>
+        <div>
+            <PricingTable/>
+
+        </div>
     )
 }
 
